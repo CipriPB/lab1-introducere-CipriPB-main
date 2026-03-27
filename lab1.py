@@ -28,3 +28,4 @@ print("tuple:", t1)
 # set din lista li 
 s1 = set(li)
 print("set din li:", s1)
+#1
